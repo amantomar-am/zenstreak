@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenStreak — Level Up Your Willpower</title>
+    <!-- Modern Typography: Poppins for that clean, fun feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Confetti Library for Celebration -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Animated background layers -->
+    <div class="bg-gradient"></div>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo-wrapper">
+                <span class="logo-icon">✨</span>
+                <h1>ZenStreak</h1>
+            </div>
+            <p class="tagline">Master yourself, conquer the day.</p>
+        </header>
+
+        <main class="glass-card">
+            <div class="streak-section">
+                <div class="streak-label label-caps">Current Streak</div>
+                <div class="streak-wrapper">
+                    <span class="streak-icon" id="streak-icon">🔥</span>
+                    <span class="streak-count" id="streak-display">0</span>
+                </div>
+                <div class="streak-unit label-caps">Consecutive Days</div>
+            </div>
+
+            <div class="action-section">
+                <button id="complete-btn" class="glow-btn">
+                    <span class="btn-text" id="btn-label">I stayed strong today 💪</span>
+                    <div class="btn-ripple"></div>
+                </button>
+                <div id="status-message" class="status-pill status-ready">Ready for check-in</div>
+            </div>
+
+            <div class="visual-progress">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-bar"></div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="label-caps">Last Win</div>
+                    <div id="last-date-display" class="stat-value">Never</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="quote-wrapper">
+                <p id="motivation-text" class="motivation-text">Loading inspiration...</p>
+            </div>
+            <div class="footer-actions">
+                <button id="reset-btn" class="ghost-btn">Clear all data</button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Core Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
